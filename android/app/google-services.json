@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1081593317041",
+    "project_id": "invatal-fashion",
+    "storage_bucket": "invatal-fashion.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1081593317041:android:c47a1e2ce8862f27784490",
+        "android_client_info": {
+          "package_name": "com.invatal.fashion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDv-d5I34JuWoWYloLnXI6gmrQoJMoalow"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
